@@ -321,7 +321,7 @@ curl -X DELETE http://localhost:8080/api/books/1
   "timestamp": "2024-02-13T10:30:00",
   "status": 404,
   "error": "Not Found",
-  "message": "Book not found with ID: 999",
+  "message": "Gagal menghapus. Buku dengan ID 999 tidak ditemukan",
   "path": "/api/books/999"
 }
 ```
@@ -410,7 +410,7 @@ DELETE http://localhost:8080/api/books/1
   "timestamp": "2024-02-13T10:30:00",
   "status": 404,
   "error": "Not Found",
-  "message": "Book not found with ID: 999",
+  "message": "Gagal menghapus. Buku dengan ID 999 tidak ditemukan",
   "path": "/api/books/999"
 }
 ```
