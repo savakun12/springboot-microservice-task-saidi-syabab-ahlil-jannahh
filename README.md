@@ -524,7 +524,19 @@ server.port=8081
 
 ---
 
-## License
+## Test Evidence
+
+All API endpoints and application functionalities have been tested using Postman and direct database verification.
+
+Test documentation and screenshots are available at the following link:
+
+**Test Evidence Document:**  
+https://docs.google.com/document/d/1ZV7bF9kb1Ul96cHYRJzhsU_OdSdjnPghikHB3ULfdSE/edit
+
+
+---
+
+### License
 
 This project is created for assessment purposes.
 
@@ -532,3 +544,7 @@ This project is created for assessment purposes.
 
 **Last Updated:** February 13, 2026  
 **Status:** ✅ Ready for Production
+
+
+
+
